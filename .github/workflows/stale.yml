@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - name: Label Stale Issues
         uses: actions/stale@1e223db275d687790206a7acac4d1a11bd6fe629 # v10.4.0
