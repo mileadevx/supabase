@@ -191,7 +191,7 @@ jobs:
 
   merge-results:
     name: 'E2E results'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     permissions: {}
     needs: [test]
     if: ${{ !cancelled() && needs.test.outputs.tests_ran == 'true' }}
